@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background: #f8f8f8;
+  padding: 2rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+}
+
+.card {
+  border-radius: 12px;
+  padding: 1.5rem;
+  color: #000;
+}
+
+.create {
+  background: #ffe6d6;
+}
+
+.headline {
+  background: #8a63d2;
+  color: #fff;
+  text-align: center;
+}
+
+.headline span {
+  color: #ffcd66;
+}
+
+.schedule {
+  background: #e9ddff;
+}
+
+.write {
+  background: #ffcc66;
+}
+
+.manage {
+  background: #fff;
+}
+
+.maintain {
+  background: #ffd94d;
+}
+
+.growth {
+  background: #fff;
+}
+
+.nonstop {
+  background: #8a63d2;
+  color: #fff;
+}
+
+.stars {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+}
+
+.chart {
+  margin-top: 0.5rem;
+}
+
+.bars {
+  display: flex;
+  gap: 4px;
+  align-items: flex-end;
+  height: 60px;
+}
+
+.bars div {
+  width: 8px;
+  background: #8a63d2;
+  border-radius: 4px;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      "create headline headline schedule"
+      "write manage maintain schedule"
+      "growth nonstop nonstop nonstop";
+  }
+
+  .create { grid-area: create; }
+  .headline { grid-area: headline; }
+  .schedule { grid-area: schedule; }
+  .write { grid-area: write; }
+  .manage { grid-area: manage; }
+  .maintain { grid-area: maintain; }
+  .growth { grid-area: growth; }
+  .nonstop { grid-area: nonstop; }
+}
